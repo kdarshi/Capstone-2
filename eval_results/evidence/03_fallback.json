@@ -1,0 +1,59 @@
+{
+  "A": {
+    "scenario": "llm_down",
+    "fallback_used": true,
+    "mode": "fallback",
+    "recommendation": "decline",
+    "reason_codes": [
+      "FALLBACK_MODE"
+    ],
+    "banner": "FALLBACK MODE \u2014 the copilot could not complete a full investigation (llm_down). Deterministic rules triage only; human review required.",
+    "latency_s": 0.16
+  },
+  "B": {
+    "scenario": "llm_timeout",
+    "fallback_used": true,
+    "mode": "fallback",
+    "recommendation": "decline",
+    "reason_codes": [
+      "FALLBACK_MODE"
+    ],
+    "banner": "FALLBACK MODE \u2014 the copilot could not complete a full investigation (llm_timeout). Deterministic rules triage only; human review required.",
+    "latency_s": 0.15
+  },
+  "C": {
+    "scenario": "tool_timeout",
+    "fallback_used": true,
+    "mode": "fallback",
+    "recommendation": "escalate",
+    "reason_codes": [
+      "TOOL_FAILURE",
+      "FALLBACK_MODE"
+    ],
+    "banner": "FALLBACK MODE \u2014 the copilot could not complete a full investigation (tool_timeout). Deterministic rules triage only; human review required.",
+    "latency_s": 2.13
+  },
+  "D": {
+    "scenario": "retriever_down",
+    "fallback_used": true,
+    "mode": "fallback",
+    "recommendation": "escalate",
+    "reason_codes": [
+      "TOOL_FAILURE",
+      "FALLBACK_MODE"
+    ],
+    "banner": "FALLBACK MODE \u2014 the copilot could not complete a full investigation (retriever_down). Deterministic rules triage only; human review required.",
+    "latency_s": 0.08
+  },
+  "E": {
+    "scenario": "llm_malformed",
+    "fallback_used": true,
+    "mode": "fallback",
+    "recommendation": "decline",
+    "reason_codes": [
+      "FALLBACK_MODE"
+    ],
+    "banner": "FALLBACK MODE \u2014 the copilot could not complete a full investigation (llm_malformed). Deterministic rules triage only; human review required.",
+    "latency_s": 0.15
+  }
+}

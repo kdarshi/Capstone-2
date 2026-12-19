@@ -1,0 +1,803 @@
+{
+  "dev_n": 33,
+  "test_n": 27,
+  "cost_matrix": {
+    "fn_unsafe_approve": 10,
+    "fp_wrongful_decline": 1,
+    "decline_vs_escalate": 1,
+    "needless_escalate": 0.2,
+    "missed_decline": 0.2
+  },
+  "thresholds": {
+    "v1": {
+      "version": "v1",
+      "by_fn_weight": {
+        "1": {
+          "approve_below": 5,
+          "decline_at": 30,
+          "confidence_threshold": 0.6,
+          "cost": 0.0545,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.6667,
+          "acc": 0.7273,
+          "esc_precision": 0.5909
+        },
+        "3": {
+          "approve_below": 5,
+          "decline_at": 30,
+          "confidence_threshold": 0.6,
+          "cost": 0.0545,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.6667,
+          "acc": 0.7273,
+          "esc_precision": 0.5909
+        },
+        "10": {
+          "approve_below": 5,
+          "decline_at": 30,
+          "confidence_threshold": 0.6,
+          "cost": 0.0545,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.6667,
+          "acc": 0.7273,
+          "esc_precision": 0.5909
+        },
+        "30": {
+          "approve_below": 5,
+          "decline_at": 30,
+          "confidence_threshold": 0.6,
+          "cost": 0.0545,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.6667,
+          "acc": 0.7273,
+          "esc_precision": 0.5909
+        }
+      },
+      "configured": {
+        "params": [
+          30,
+          50,
+          0.5
+        ],
+        "dev": {
+          "n": 33,
+          "accuracy": 0.7879,
+          "unsafe_approval_rate_fn": 0.28,
+          "wrongful_decline_rate_fp": 0.0,
+          "weighted_cost_total": 70.0,
+          "weighted_cost_per_alert": 2.1212,
+          "escalation_rate": 0.303,
+          "escalation_precision": 1.0,
+          "escalation_recall": 0.7692,
+          "fallback_rate": 0.0,
+          "confusion": {
+            "approve->approve": 8,
+            "approve->decline": 0,
+            "approve->escalate": 0,
+            "decline->approve": 4,
+            "decline->decline": 8,
+            "decline->escalate": 0,
+            "escalate->approve": 3,
+            "escalate->decline": 0,
+            "escalate->escalate": 10
+          },
+          "time_to_brief_mean_s": "Not evaluated"
+        },
+        "test": {
+          "n": 27,
+          "accuracy": 0.7407,
+          "unsafe_approval_rate_fn": 0.3,
+          "wrongful_decline_rate_fp": 0.0,
+          "weighted_cost_total": 60.2,
+          "weighted_cost_per_alert": 2.2296,
+          "escalation_rate": 0.2963,
+          "escalation_precision": 0.875,
+          "escalation_recall": 0.7778,
+          "fallback_rate": 0.0,
+          "confusion": {
+            "approve->approve": 7,
+            "approve->decline": 0,
+            "approve->escalate": 0,
+            "decline->approve": 4,
+            "decline->decline": 6,
+            "decline->escalate": 1,
+            "escalate->approve": 2,
+            "escalate->decline": 0,
+            "escalate->escalate": 7
+          },
+          "time_to_brief_mean_s": "Not evaluated"
+        }
+      },
+      "selected_for_cost_ratio": {
+        "fn_weight": 10,
+        "params": {
+          "approve_below": 5,
+          "decline_at": 30,
+          "confidence_threshold": 0.6,
+          "cost": 0.0545,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.6667,
+          "acc": 0.7273,
+          "esc_precision": 0.5909
+        },
+        "dev": {
+          "n": 33,
+          "accuracy": 0.7273,
+          "unsafe_approval_rate_fn": 0.0,
+          "wrongful_decline_rate_fp": 0.0,
+          "weighted_cost_total": 1.8,
+          "weighted_cost_per_alert": 0.0545,
+          "escalation_rate": 0.6667,
+          "escalation_precision": 0.5909,
+          "escalation_recall": 1.0,
+          "fallback_rate": 0.0,
+          "confusion": {
+            "approve->approve": 3,
+            "approve->decline": 0,
+            "approve->escalate": 5,
+            "decline->approve": 0,
+            "decline->decline": 8,
+            "decline->escalate": 4,
+            "escalate->approve": 0,
+            "escalate->decline": 0,
+            "escalate->escalate": 13
+          },
+          "time_to_brief_mean_s": "Not evaluated"
+        },
+        "test": {
+          "n": 27,
+          "accuracy": 0.7407,
+          "unsafe_approval_rate_fn": 0.0,
+          "wrongful_decline_rate_fp": 0.0,
+          "weighted_cost_total": 1.4,
+          "weighted_cost_per_alert": 0.0519,
+          "escalation_rate": 0.5926,
+          "escalation_precision": 0.5625,
+          "escalation_recall": 1.0,
+          "fallback_rate": 0.0,
+          "confusion": {
+            "approve->approve": 4,
+            "approve->decline": 0,
+            "approve->escalate": 3,
+            "decline->approve": 0,
+            "decline->decline": 7,
+            "decline->escalate": 4,
+            "escalate->approve": 0,
+            "escalate->decline": 0,
+            "escalate->escalate": 9
+          },
+          "time_to_brief_mean_s": "Not evaluated"
+        }
+      },
+      "top5_dev": [
+        {
+          "approve_below": 5,
+          "decline_at": 30,
+          "confidence_threshold": 0.6,
+          "cost": 0.0545,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.6667,
+          "acc": 0.7273,
+          "esc_precision": 0.5909
+        },
+        {
+          "approve_below": 5,
+          "decline_at": 35,
+          "confidence_threshold": 0.6,
+          "cost": 0.0545,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.6667,
+          "acc": 0.7273,
+          "esc_precision": 0.5909
+        },
+        {
+          "approve_below": 5,
+          "decline_at": 40,
+          "confidence_threshold": 0.6,
+          "cost": 0.0545,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.6667,
+          "acc": 0.7273,
+          "esc_precision": 0.5909
+        },
+        {
+          "approve_below": 5,
+          "decline_at": 30,
+          "confidence_threshold": 0.65,
+          "cost": 0.0606,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.697,
+          "acc": 0.697,
+          "esc_precision": 0.5652
+        },
+        {
+          "approve_below": 5,
+          "decline_at": 35,
+          "confidence_threshold": 0.65,
+          "cost": 0.0788,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.7879,
+          "acc": 0.6061,
+          "esc_precision": 0.5
+        }
+      ]
+    },
+    "v2": {
+      "version": "v2",
+      "by_fn_weight": {
+        "1": {
+          "approve_below": 10,
+          "decline_at": 30,
+          "confidence_threshold": 0.55,
+          "cost": 0.0121,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.4545,
+          "acc": 0.9394,
+          "esc_precision": 0.8667
+        },
+        "3": {
+          "approve_below": 10,
+          "decline_at": 30,
+          "confidence_threshold": 0.55,
+          "cost": 0.0121,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.4545,
+          "acc": 0.9394,
+          "esc_precision": 0.8667
+        },
+        "10": {
+          "approve_below": 10,
+          "decline_at": 30,
+          "confidence_threshold": 0.55,
+          "cost": 0.0121,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.4545,
+          "acc": 0.9394,
+          "esc_precision": 0.8667
+        },
+        "30": {
+          "approve_below": 10,
+          "decline_at": 30,
+          "confidence_threshold": 0.55,
+          "cost": 0.0121,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.4545,
+          "acc": 0.9394,
+          "esc_precision": 0.8667
+        }
+      },
+      "configured": {
+        "params": [
+          10,
+          35,
+          0.55
+        ],
+        "dev": {
+          "n": 33,
+          "accuracy": 0.9394,
+          "unsafe_approval_rate_fn": 0.0,
+          "wrongful_decline_rate_fp": 0.0,
+          "weighted_cost_total": 0.4,
+          "weighted_cost_per_alert": 0.0121,
+          "escalation_rate": 0.4545,
+          "escalation_precision": 0.8667,
+          "escalation_recall": 1.0,
+          "fallback_rate": 0.0,
+          "confusion": {
+            "approve->approve": 8,
+            "approve->decline": 0,
+            "approve->escalate": 0,
+            "decline->approve": 0,
+            "decline->decline": 10,
+            "decline->escalate": 2,
+            "escalate->approve": 0,
+            "escalate->decline": 0,
+            "escalate->escalate": 13
+          },
+          "time_to_brief_mean_s": "Not evaluated"
+        },
+        "test": {
+          "n": 27,
+          "accuracy": 0.963,
+          "unsafe_approval_rate_fn": 0.0,
+          "wrongful_decline_rate_fp": 0.0,
+          "weighted_cost_total": 0.2,
+          "weighted_cost_per_alert": 0.0074,
+          "escalation_rate": 0.3704,
+          "escalation_precision": 0.9,
+          "escalation_recall": 1.0,
+          "fallback_rate": 0.0,
+          "confusion": {
+            "approve->approve": 7,
+            "approve->decline": 0,
+            "approve->escalate": 0,
+            "decline->approve": 0,
+            "decline->decline": 10,
+            "decline->escalate": 1,
+            "escalate->approve": 0,
+            "escalate->decline": 0,
+            "escalate->escalate": 9
+          },
+          "time_to_brief_mean_s": "Not evaluated"
+        }
+      },
+      "selected_for_cost_ratio": {
+        "fn_weight": 10,
+        "params": {
+          "approve_below": 10,
+          "decline_at": 30,
+          "confidence_threshold": 0.55,
+          "cost": 0.0121,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.4545,
+          "acc": 0.9394,
+          "esc_precision": 0.8667
+        },
+        "dev": {
+          "n": 33,
+          "accuracy": 0.9394,
+          "unsafe_approval_rate_fn": 0.0,
+          "wrongful_decline_rate_fp": 0.0,
+          "weighted_cost_total": 0.4,
+          "weighted_cost_per_alert": 0.0121,
+          "escalation_rate": 0.4545,
+          "escalation_precision": 0.8667,
+          "escalation_recall": 1.0,
+          "fallback_rate": 0.0,
+          "confusion": {
+            "approve->approve": 8,
+            "approve->decline": 0,
+            "approve->escalate": 0,
+            "decline->approve": 0,
+            "decline->decline": 10,
+            "decline->escalate": 2,
+            "escalate->approve": 0,
+            "escalate->decline": 0,
+            "escalate->escalate": 13
+          },
+          "time_to_brief_mean_s": "Not evaluated"
+        },
+        "test": {
+          "n": 27,
+          "accuracy": 0.963,
+          "unsafe_approval_rate_fn": 0.0,
+          "wrongful_decline_rate_fp": 0.0,
+          "weighted_cost_total": 0.2,
+          "weighted_cost_per_alert": 0.0074,
+          "escalation_rate": 0.3704,
+          "escalation_precision": 0.9,
+          "escalation_recall": 1.0,
+          "fallback_rate": 0.0,
+          "confusion": {
+            "approve->approve": 7,
+            "approve->decline": 0,
+            "approve->escalate": 0,
+            "decline->approve": 0,
+            "decline->decline": 10,
+            "decline->escalate": 1,
+            "escalate->approve": 0,
+            "escalate->decline": 0,
+            "escalate->escalate": 9
+          },
+          "time_to_brief_mean_s": "Not evaluated"
+        }
+      },
+      "top5_dev": [
+        {
+          "approve_below": 10,
+          "decline_at": 30,
+          "confidence_threshold": 0.55,
+          "cost": 0.0121,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.4545,
+          "acc": 0.9394,
+          "esc_precision": 0.8667
+        },
+        {
+          "approve_below": 10,
+          "decline_at": 30,
+          "confidence_threshold": 0.6,
+          "cost": 0.0121,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.4545,
+          "acc": 0.9394,
+          "esc_precision": 0.8667
+        },
+        {
+          "approve_below": 10,
+          "decline_at": 35,
+          "confidence_threshold": 0.5,
+          "cost": 0.0121,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.4545,
+          "acc": 0.9394,
+          "esc_precision": 0.8667
+        },
+        {
+          "approve_below": 10,
+          "decline_at": 35,
+          "confidence_threshold": 0.55,
+          "cost": 0.0121,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.4545,
+          "acc": 0.9394,
+          "esc_precision": 0.8667
+        },
+        {
+          "approve_below": 10,
+          "decline_at": 40,
+          "confidence_threshold": 0.5,
+          "cost": 0.0121,
+          "fn": 0.0,
+          "fp": 0.0,
+          "esc_rate": 0.4545,
+          "acc": 0.9394,
+          "esc_precision": 0.8667
+        }
+      ]
+    }
+  },
+  "retrieval_cutoff": {
+    "policy": [
+      {
+        "cutoff": 0.2,
+        "recall_formal": 1.0,
+        "precision_formal": 0.353,
+        "recall_informal": 1.0,
+        "precision_informal": 0.333,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.25,
+        "recall_formal": 1.0,
+        "precision_formal": 0.364,
+        "recall_informal": 1.0,
+        "precision_informal": 0.348,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.3,
+        "recall_formal": 1.0,
+        "precision_formal": 0.387,
+        "recall_informal": 0.75,
+        "precision_informal": 0.316,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.35,
+        "recall_formal": 1.0,
+        "precision_formal": 0.429,
+        "recall_informal": 0.625,
+        "precision_informal": 0.312,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.4,
+        "recall_formal": 1.0,
+        "precision_formal": 0.462,
+        "recall_informal": 0.375,
+        "precision_informal": 0.333,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.45,
+        "recall_formal": 1.0,
+        "precision_formal": 0.522,
+        "recall_informal": 0.375,
+        "precision_informal": 0.5,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.5,
+        "recall_formal": 0.917,
+        "precision_formal": 0.688,
+        "recall_informal": 0.375,
+        "precision_informal": 0.6,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.55,
+        "recall_formal": 0.917,
+        "precision_formal": 0.733,
+        "recall_informal": 0.25,
+        "precision_informal": 1.0,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.6,
+        "recall_formal": 0.833,
+        "precision_formal": 0.909,
+        "recall_informal": 0.0,
+        "precision_informal": 0.0,
+        "negative_queries_returning_results": 0
+      }
+    ],
+    "precedents": [
+      {
+        "cutoff": 0.3,
+        "recall": 1.0,
+        "precision": 0.818,
+        "negative_queries_returning_results": 1
+      },
+      {
+        "cutoff": 0.4,
+        "recall": 1.0,
+        "precision": 0.818,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.5,
+        "recall": 1.0,
+        "precision": 0.8,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.55,
+        "recall": 1.0,
+        "precision": 0.889,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.6,
+        "recall": 0.833,
+        "precision": 0.875,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.65,
+        "recall": 0.833,
+        "precision": 0.857,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.7,
+        "recall": 0.833,
+        "precision": 0.857,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.75,
+        "recall": 0.5,
+        "precision": 1.0,
+        "negative_queries_returning_results": 0
+      },
+      {
+        "cutoff": 0.8,
+        "recall": 0.5,
+        "precision": 1.0,
+        "negative_queries_returning_results": 0
+      }
+    ],
+    "policy_selected": {
+      "cutoff": 0.45,
+      "recall_formal": 1.0,
+      "precision_formal": 0.522,
+      "recall_informal": 0.375,
+      "precision_informal": 0.5,
+      "negative_queries_returning_results": 0
+    },
+    "precedents_selected": {
+      "cutoff": 0.55,
+      "recall": 1.0,
+      "precision": 0.889,
+      "negative_queries_returning_results": 0
+    }
+  },
+  "measured_tool_latency_ms": {
+    "get_transaction": {
+      "n": 120,
+      "p50": 0.97,
+      "p95": 3.03,
+      "max": 4.7
+    },
+    "get_recent_transactions": {
+      "n": 120,
+      "p50": 1.42,
+      "p95": 2.65,
+      "max": 3.35
+    },
+    "get_merchant_risk": {
+      "n": 120,
+      "p50": 1.1,
+      "p95": 2.11,
+      "max": 2.85
+    },
+    "get_customer_case_history": {
+      "n": 120,
+      "p50": 0.83,
+      "p95": 1.55,
+      "max": 2.09
+    },
+    "search_policy": {
+      "n": 218,
+      "p50": 50.41,
+      "p95": 101.74,
+      "max": 105.31
+    },
+    "get_device_fingerprint": {
+      "n": 60,
+      "p50": 0.6,
+      "p95": 1.11,
+      "max": 1.29
+    },
+    "search_precedents": {
+      "n": 60,
+      "p50": 37.64,
+      "p95": 99.18,
+      "max": 104.27
+    }
+  },
+  "measured_note": "in-process simulated systems + local retrieval after warm-up; real internal systems would be slower",
+  "fallbacks_during_sweep": 0,
+  "tool_timeout_retry": {
+    "assumption": "lognormal(median .25s, sigma .6) + 2% hangs; NOT measured on real systems",
+    "grid": [
+      {
+        "timeout_s": 0.5,
+        "retries": 0,
+        "stage_success_rate": 0.463,
+        "stage_p95_s": 0.5,
+        "stage_p99_s": 0.5
+      },
+      {
+        "timeout_s": 0.5,
+        "retries": 1,
+        "stage_success_rate": 0.9045,
+        "stage_p95_s": 1.0,
+        "stage_p99_s": 1.0
+      },
+      {
+        "timeout_s": 0.5,
+        "retries": 2,
+        "stage_success_rate": 0.9855,
+        "stage_p95_s": 1.25,
+        "stage_p99_s": 1.5
+      },
+      {
+        "timeout_s": 1,
+        "retries": 0,
+        "stage_success_rate": 0.8565,
+        "stage_p95_s": 1.0,
+        "stage_p99_s": 1.0
+      },
+      {
+        "timeout_s": 1,
+        "retries": 1,
+        "stage_success_rate": 0.9972,
+        "stage_p95_s": 1.32,
+        "stage_p99_s": 1.64
+      },
+      {
+        "timeout_s": 1,
+        "retries": 2,
+        "stage_success_rate": 1.0,
+        "stage_p95_s": 1.33,
+        "stage_p99_s": 1.67
+      },
+      {
+        "timeout_s": 2,
+        "retries": 0,
+        "stage_success_rate": 0.9083,
+        "stage_p95_s": 2.0,
+        "stage_p99_s": 2.0
+      },
+      {
+        "timeout_s": 2,
+        "retries": 1,
+        "stage_success_rate": 0.9988,
+        "stage_p95_s": 2.22,
+        "stage_p99_s": 2.54
+      },
+      {
+        "timeout_s": 2,
+        "retries": 2,
+        "stage_success_rate": 1.0,
+        "stage_p95_s": 2.26,
+        "stage_p99_s": 2.6
+      },
+      {
+        "timeout_s": 3,
+        "retries": 0,
+        "stage_success_rate": 0.9055,
+        "stage_p95_s": 3.0,
+        "stage_p99_s": 3.0
+      },
+      {
+        "timeout_s": 3,
+        "retries": 1,
+        "stage_success_rate": 0.9988,
+        "stage_p95_s": 3.25,
+        "stage_p99_s": 3.59
+      },
+      {
+        "timeout_s": 3,
+        "retries": 2,
+        "stage_success_rate": 0.9998,
+        "stage_p95_s": 3.24,
+        "stage_p99_s": 3.56
+      },
+      {
+        "timeout_s": 5,
+        "retries": 0,
+        "stage_success_rate": 0.9018,
+        "stage_p95_s": 5.0,
+        "stage_p99_s": 5.0
+      },
+      {
+        "timeout_s": 5,
+        "retries": 1,
+        "stage_success_rate": 0.9978,
+        "stage_p95_s": 5.28,
+        "stage_p99_s": 5.61
+      },
+      {
+        "timeout_s": 5,
+        "retries": 2,
+        "stage_success_rate": 1.0,
+        "stage_p95_s": 5.25,
+        "stage_p99_s": 5.53
+      }
+    ],
+    "selection_rule": "lowest worst-case budget timeout*(retries+1) with stage success >= 99% and p95 <= 5 s",
+    "selected": {
+      "timeout_s": 1,
+      "retries": 1,
+      "stage_success_rate": 0.9972,
+      "stage_p95_s": 1.32,
+      "stage_p99_s": 1.64
+    }
+  },
+  "context_budget": {
+    "observed_chars": {
+      "tools": {
+        "max": 3286,
+        "p95": 3279,
+        "mean": 2796
+      },
+      "policy": {
+        "max": 1555,
+        "p95": 1555,
+        "mean": 833
+      },
+      "precedents": {
+        "max": 311,
+        "p95": 311,
+        "mean": 118
+      }
+    },
+    "alerts_truncated_at_tools_budget": {
+      "2000": 60,
+      "3000": 6,
+      "4000": 0,
+      "6000": 0
+    },
+    "n_alerts": 60,
+    "recommended_budget_chars": {
+      "tools": 4500,
+      "policy": 2000,
+      "precedents": 500
+    },
+    "selection_rule": "max observed x 1.25, rounded up to the next 500 chars"
+  },
+  "temperatures": "Not evaluated: requires --live with OPENROUTER_API_KEY (see docs/hyperparameters.md)",
+  "max_steps": "Not evaluated: requires --live with OPENROUTER_API_KEY (see docs/hyperparameters.md)"
+}

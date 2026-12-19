@@ -1,0 +1,11 @@
+# Evaluation settings and stated ASSUMPTIONS (not measured with real analysts).
+cost_matrix:            # cost of (gold -> predicted); default 0. FN (unsafe approve) weighted heavily.
+  fn_unsafe_approve: 10   # predicted approve when gold is decline/escalate  (fraud or unreviewed risk released)
+  fp_wrongful_decline: 1  # predicted decline when gold is approve            (good customer blocked)
+  decline_vs_escalate: 1  # predicted decline when gold is escalate           (decided what needed a human)
+  needless_escalate: 0.2  # predicted escalate when gold is approve/decline   (analyst workload only)
+  missed_decline: 0.2     # predicted escalate when gold is decline (safe, covered by needless_escalate)
+time_saved_assumptions:
+  manual_minutes_per_alert: 12   # ASSUMPTION: hand-pulling 4 systems; the PDF gives no figure
+  review_minutes_per_alert: 2    # ASSUMPTION: analyst reads a brief and signs off
+latency_target_s: 60

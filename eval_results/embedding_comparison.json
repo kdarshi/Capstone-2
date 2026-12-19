@@ -1,0 +1,62 @@
+{
+  "BAAI/bge-small-en-v1.5": {
+    "policy_formal": {
+      "n": 12,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "mrr": 1.0,
+      "min_true_sim": 0.722
+    },
+    "policy_informal": {
+      "n": 8,
+      "hit@1": 0.5,
+      "hit@3": 0.875,
+      "mrr": 0.719,
+      "min_true_sim": 0.583
+    },
+    "precedent_informal": {
+      "n": 6,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "mrr": 1.0,
+      "min_true_sim": 0.823
+    },
+    "max_negative_sim_policy": 0.485,
+    "max_negative_sim_precedent": 0.65,
+    "mean_mrr": 0.906,
+    "policy_gap": 0.098,
+    "precedent_gap": 0.173,
+    "min_gap": 0.098
+  },
+  "sentence-transformers/all-MiniLM-L6-v2": {
+    "policy_formal": {
+      "n": 12,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "mrr": 1.0,
+      "min_true_sim": 0.48
+    },
+    "policy_informal": {
+      "n": 8,
+      "hit@1": 0.5,
+      "hit@3": 1.0,
+      "mrr": 0.708,
+      "min_true_sim": 0.264
+    },
+    "precedent_informal": {
+      "n": 6,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "mrr": 1.0,
+      "min_true_sim": 0.578
+    },
+    "max_negative_sim_policy": 0.079,
+    "max_negative_sim_precedent": 0.368,
+    "mean_mrr": 0.903,
+    "policy_gap": 0.185,
+    "precedent_gap": 0.21,
+    "min_gap": 0.185
+  },
+  "selected": "sentence-transformers/all-MiniLM-L6-v2",
+  "selection_rule": "max mean MRR; ties (<=0.01) broken by larger min(true-vs-negative similarity gap)"
+}

@@ -1,0 +1,33 @@
+{
+  "low/120": {
+    "tier": "R0",
+    "model": "anthropic/claude-haiku-4.5",
+    "reason": "low risk and amount < 500 -> cheapest fast model"
+  },
+  "medium/800": {
+    "tier": "R1",
+    "model": "nvidia/nemotron-3-super-120b-a12b",
+    "reason": "everything else -> mid model"
+  },
+  "high/50": {
+    "tier": "R2",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "reason": "high upstream risk or amount >= 2,000 -> strongest model"
+  },
+  "low/2500": {
+    "tier": "R2",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "reason": "high upstream risk or amount >= 2,000 -> strongest model"
+  },
+  "strong model unavailable": {
+    "tier": "R2",
+    "model": "nvidia/nemotron-3-super-120b-a12b",
+    "switched_from": "nvidia/nemotron-3-ultra-550b-a55b",
+    "reason": "high upstream risk or amount >= 2,000 -> strongest model; nvidia/nemotron-3-ultra-550b-a55b unavailable -> explicit switch to nvidia/nemotron-3-super-120b-a12b"
+  },
+  "R3": {
+    "tier": "R3",
+    "model": null,
+    "reason": "guardrail trip or insufficient evidence -> no LLM, forced escalate"
+  }
+}

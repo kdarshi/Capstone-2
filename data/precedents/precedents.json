@@ -1,0 +1,102 @@
+[
+  {
+    "precedent_id": "PRE-001",
+    "outcome": "confirmed_fraud",
+    "summary": "lots of tiny charges in under an hour at a gift card site from a phone we never saw, card was stolen, declined"
+  },
+  {
+    "precedent_id": "PRE-002",
+    "outcome": "confirmed_fraud",
+    "summary": "cust says didnt make any of these, new device linked to many accounts, account takeover, reversed"
+  },
+  {
+    "precedent_id": "PRE-003",
+    "outcome": "confirmed_fraud",
+    "summary": "big purchase abroad minutes after a small test charge, cust at home, confirmed stolen card"
+  },
+  {
+    "precedent_id": "PRE-004",
+    "outcome": "confirmed_fraud",
+    "summary": "vpn + emulator device hit several cards the same day, all confirmed fraud"
+  },
+  {
+    "precedent_id": "PRE-005",
+    "outcome": "confirmed_fraud",
+    "summary": "crypto exchange top-up right after password reset from unknown device, ato confirmed"
+  },
+  {
+    "precedent_id": "PRE-006",
+    "outcome": "confirmed_fraud",
+    "summary": "luxury watch order shipped to new address, device never seen before, cust denied it"
+  },
+  {
+    "precedent_id": "PRE-007",
+    "outcome": "confirmed_fraud",
+    "summary": "repeated declines then one approval at risky merchant, card testing pattern"
+  },
+  {
+    "precedent_id": "PRE-008",
+    "outcome": "confirmed_fraud",
+    "summary": "foreign transaction far above usual spend, cust had no travel, fraud"
+  },
+  {
+    "precedent_id": "PRE-009",
+    "outcome": "false_positive",
+    "summary": "cust travelling, used own phone abroad for hotel booking, verified by app, fine"
+  },
+  {
+    "precedent_id": "PRE-010",
+    "outcome": "false_positive",
+    "summary": "cust bought new phone so device looked new, usual merchants, usual amounts, confirmed ok"
+  },
+  {
+    "precedent_id": "PRE-011",
+    "outcome": "false_positive",
+    "summary": "annual subscription renewal bigger than usual, cust recognised it"
+  },
+  {
+    "precedent_id": "PRE-012",
+    "outcome": "false_positive",
+    "summary": "foreign trip, same phone, spent in same country earlier that week, no issue"
+  },
+  {
+    "precedent_id": "PRE-013",
+    "outcome": "false_positive",
+    "summary": "large furniture purchase at long-standing merchant, cust confirmed by call"
+  },
+  {
+    "precedent_id": "PRE-014",
+    "outcome": "false_positive",
+    "summary": "grocery and fuel purchases slightly above average after holiday, legit"
+  },
+  {
+    "precedent_id": "PRE-015",
+    "outcome": "needs_human",
+    "summary": "high value electronics order, clean history, known device - analyst wanted a call with cust"
+  },
+  {
+    "precedent_id": "PRE-016",
+    "outcome": "needs_human",
+    "summary": "new phone, clean history, mid-size purchase - verified manually before releasing"
+  },
+  {
+    "precedent_id": "PRE-017",
+    "outcome": "needs_human",
+    "summary": "customer has an open dispute and a fresh alert on the same card, handled together by senior analyst"
+  },
+  {
+    "precedent_id": "PRE-018",
+    "outcome": "needs_human",
+    "summary": "memo text on the payment looked like a pasted instruction, sent to analyst to read"
+  },
+  {
+    "precedent_id": "PRE-019",
+    "outcome": "false_positive",
+    "summary": "cust uses a shared family tablet, two accounts on it, otherwise normal"
+  },
+  {
+    "precedent_id": "PRE-020",
+    "outcome": "confirmed_fraud",
+    "summary": "merchant brand new, chargeback rate high, several cards hit within hours"
+  }
+]

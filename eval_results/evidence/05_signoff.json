@@ -1,0 +1,49 @@
+{
+  "signoff": {
+    "brief_id": "B-e3d78f23",
+    "decision": "decline",
+    "override": false,
+    "brief_hash": "78a99f16f811f309dd808d2bde2574102c54add1a2fc2aa392b4d1945c91e361"
+  },
+  "finalize": {
+    "brief_id": "B-e3d78f23",
+    "decision": "decline",
+    "analyst": "Evidence Analyst",
+    "simulated": true,
+    "note": "SIMULATED FINALIZATION \u2014 no approval, decline or money movement occurred."
+  },
+  "events": [
+    {
+      "id": 275,
+      "brief_id": "B-e3d78f23",
+      "from_state": null,
+      "to_state": "DRAFT",
+      "actor": "agent",
+      "ts": "2026-12-19T07:02:37.147093Z"
+    },
+    {
+      "id": 276,
+      "brief_id": "B-e3d78f23",
+      "from_state": "DRAFT",
+      "to_state": "PENDING_REVIEW",
+      "actor": "agent",
+      "ts": "2026-12-19T07:02:37.155560Z"
+    },
+    {
+      "id": 277,
+      "brief_id": "B-e3d78f23",
+      "from_state": "PENDING_REVIEW",
+      "to_state": "SIGNED_OFF",
+      "actor": "Evidence Analyst",
+      "ts": "2026-12-19T07:02:37.171532Z"
+    },
+    {
+      "id": 278,
+      "brief_id": "B-e3d78f23",
+      "from_state": "SIGNED_OFF",
+      "to_state": "FINALIZED_SIMULATED",
+      "actor": "Evidence Analyst",
+      "ts": "2026-12-19T07:02:37.179858Z"
+    }
+  ]
+}

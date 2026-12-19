@@ -1,0 +1,602 @@
+[
+  {
+    "alert_id": "A-001",
+    "transaction_id": "T-00597",
+    "card_id": "K-0036",
+    "customer_id": "C-0036",
+    "amount": 48.95,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-002",
+    "transaction_id": "T-00747",
+    "card_id": "K-0046",
+    "customer_id": "C-0046",
+    "amount": 81.18,
+    "risk_hint": "low",
+    "rule_triggered": "open_case",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-003",
+    "transaction_id": "T-00090",
+    "card_id": "K-0006",
+    "customer_id": "C-0006",
+    "amount": 47.92,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-004",
+    "transaction_id": "T-00817",
+    "card_id": "K-0050",
+    "customer_id": "C-0050",
+    "amount": 6.64,
+    "risk_hint": "high",
+    "rule_triggered": "velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-005",
+    "transaction_id": "T-00717",
+    "card_id": "K-0044",
+    "customer_id": "C-0044",
+    "amount": 8362.75,
+    "risk_hint": "medium",
+    "rule_triggered": "high_amount",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-006",
+    "transaction_id": "T-00015",
+    "card_id": "K-0001",
+    "customer_id": "C-0001",
+    "amount": 136.25,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-007",
+    "transaction_id": "T-00912",
+    "card_id": "K-0056",
+    "customer_id": "C-0056",
+    "amount": 482.23,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-008",
+    "transaction_id": "T-00972",
+    "card_id": "K-0060",
+    "customer_id": "C-0060",
+    "amount": 147.01,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-009",
+    "transaction_id": "T-00867",
+    "card_id": "K-0053",
+    "customer_id": "C-0053",
+    "amount": 295.23,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-010",
+    "transaction_id": "T-00429",
+    "card_id": "K-0025",
+    "customer_id": "C-0025",
+    "amount": 787.1,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-011",
+    "transaction_id": "T-00150",
+    "card_id": "K-0010",
+    "customer_id": "C-0010",
+    "amount": 18.26,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-012",
+    "transaction_id": "T-00837",
+    "card_id": "K-0051",
+    "customer_id": "C-0051",
+    "amount": 4.77,
+    "risk_hint": "high",
+    "rule_triggered": "velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-013",
+    "transaction_id": "T-00492",
+    "card_id": "K-0029",
+    "customer_id": "C-0029",
+    "amount": 296.89,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-014",
+    "transaction_id": "T-00361",
+    "card_id": "K-0021",
+    "customer_id": "C-0021",
+    "amount": 3.29,
+    "risk_hint": "high",
+    "rule_triggered": "velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-015",
+    "transaction_id": "T-00462",
+    "card_id": "K-0027",
+    "customer_id": "C-0027",
+    "amount": 266.19,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-016",
+    "transaction_id": "T-00672",
+    "card_id": "K-0041",
+    "customer_id": "C-0041",
+    "amount": 8265.22,
+    "risk_hint": "medium",
+    "rule_triggered": "high_amount",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-017",
+    "transaction_id": "T-00340",
+    "card_id": "K-0020",
+    "customer_id": "C-0020",
+    "amount": 4.94,
+    "risk_hint": "high",
+    "rule_triggered": "velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-018",
+    "transaction_id": "T-00522",
+    "card_id": "K-0031",
+    "customer_id": "C-0031",
+    "amount": 155.3,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-019",
+    "transaction_id": "T-00642",
+    "card_id": "K-0039",
+    "customer_id": "C-0039",
+    "amount": 191.68,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-020",
+    "transaction_id": "T-00184",
+    "card_id": "K-0012",
+    "customer_id": "C-0012",
+    "amount": 141.64,
+    "risk_hint": "medium",
+    "rule_triggered": "geo_velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-021",
+    "transaction_id": "T-00552",
+    "card_id": "K-0033",
+    "customer_id": "C-0033",
+    "amount": 375.87,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-022",
+    "transaction_id": "T-00777",
+    "card_id": "K-0048",
+    "customer_id": "C-0048",
+    "amount": 47.94,
+    "risk_hint": "low",
+    "rule_triggered": "open_case",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-023",
+    "transaction_id": "T-00797",
+    "card_id": "K-0049",
+    "customer_id": "C-0049",
+    "amount": 6.82,
+    "risk_hint": "high",
+    "rule_triggered": "velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-024",
+    "transaction_id": "T-00507",
+    "card_id": "K-0030",
+    "customer_id": "C-0030",
+    "amount": 201.07,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-025",
+    "transaction_id": "T-00537",
+    "card_id": "K-0032",
+    "customer_id": "C-0032",
+    "amount": 189.49,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-026",
+    "transaction_id": "T-00687",
+    "card_id": "K-0042",
+    "customer_id": "C-0042",
+    "amount": 12225.66,
+    "risk_hint": "medium",
+    "rule_triggered": "high_amount",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-027",
+    "transaction_id": "T-00882",
+    "card_id": "K-0054",
+    "customer_id": "C-0054",
+    "amount": 507.2,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-028",
+    "transaction_id": "T-00927",
+    "card_id": "K-0057",
+    "customer_id": "C-0057",
+    "amount": 73.21,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-029",
+    "transaction_id": "T-00477",
+    "card_id": "K-0028",
+    "customer_id": "C-0028",
+    "amount": 195.02,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-030",
+    "transaction_id": "T-00411",
+    "card_id": "K-0024",
+    "customer_id": "C-0024",
+    "amount": 241.47,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-031",
+    "transaction_id": "T-00319",
+    "card_id": "K-0019",
+    "customer_id": "C-0019",
+    "amount": 2.83,
+    "risk_hint": "high",
+    "rule_triggered": "velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-032",
+    "transaction_id": "T-00942",
+    "card_id": "K-0058",
+    "customer_id": "C-0058",
+    "amount": 20.32,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-033",
+    "transaction_id": "T-00105",
+    "card_id": "K-0007",
+    "customer_id": "C-0007",
+    "amount": 39.21,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-034",
+    "transaction_id": "T-00582",
+    "card_id": "K-0035",
+    "customer_id": "C-0035",
+    "amount": 96.32,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-035",
+    "transaction_id": "T-00167",
+    "card_id": "K-0011",
+    "customer_id": "C-0011",
+    "amount": 149.93,
+    "risk_hint": "medium",
+    "rule_triggered": "geo_velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-036",
+    "transaction_id": "T-00045",
+    "card_id": "K-0003",
+    "customer_id": "C-0003",
+    "amount": 38.35,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-037",
+    "transaction_id": "T-00235",
+    "card_id": "K-0015",
+    "customer_id": "C-0015",
+    "amount": 39.42,
+    "risk_hint": "medium",
+    "rule_triggered": "geo_velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-038",
+    "transaction_id": "T-00377",
+    "card_id": "K-0022",
+    "customer_id": "C-0022",
+    "amount": 468.4,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-039",
+    "transaction_id": "T-00120",
+    "card_id": "K-0008",
+    "customer_id": "C-0008",
+    "amount": 84.99,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-040",
+    "transaction_id": "T-00201",
+    "card_id": "K-0013",
+    "customer_id": "C-0013",
+    "amount": 112.11,
+    "risk_hint": "medium",
+    "rule_triggered": "geo_velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-041",
+    "transaction_id": "T-00030",
+    "card_id": "K-0002",
+    "customer_id": "C-0002",
+    "amount": 22.59,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-042",
+    "transaction_id": "T-00075",
+    "card_id": "K-0005",
+    "customer_id": "C-0005",
+    "amount": 37.68,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-043",
+    "transaction_id": "T-00135",
+    "card_id": "K-0009",
+    "customer_id": "C-0009",
+    "amount": 57.98,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-044",
+    "transaction_id": "T-00298",
+    "card_id": "K-0018",
+    "customer_id": "C-0018",
+    "amount": 3.24,
+    "risk_hint": "high",
+    "rule_triggered": "velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-045",
+    "transaction_id": "T-00393",
+    "card_id": "K-0023",
+    "customer_id": "C-0023",
+    "amount": 319.9,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-046",
+    "transaction_id": "T-00762",
+    "card_id": "K-0047",
+    "customer_id": "C-0047",
+    "amount": 32.61,
+    "risk_hint": "low",
+    "rule_triggered": "open_case",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-047",
+    "transaction_id": "T-00897",
+    "card_id": "K-0055",
+    "customer_id": "C-0055",
+    "amount": 478.4,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-048",
+    "transaction_id": "T-00957",
+    "card_id": "K-0059",
+    "customer_id": "C-0059",
+    "amount": 26.37,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-049",
+    "transaction_id": "T-00657",
+    "card_id": "K-0040",
+    "customer_id": "C-0040",
+    "amount": 126.86,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-050",
+    "transaction_id": "T-00852",
+    "card_id": "K-0052",
+    "customer_id": "C-0052",
+    "amount": 753.57,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-051",
+    "transaction_id": "T-00446",
+    "card_id": "K-0026",
+    "customer_id": "C-0026",
+    "amount": 371.34,
+    "risk_hint": "high",
+    "rule_triggered": "geo_mismatch",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-052",
+    "transaction_id": "T-00702",
+    "card_id": "K-0043",
+    "customer_id": "C-0043",
+    "amount": 9812.75,
+    "risk_hint": "medium",
+    "rule_triggered": "high_amount",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-053",
+    "transaction_id": "T-00218",
+    "card_id": "K-0014",
+    "customer_id": "C-0014",
+    "amount": 116.72,
+    "risk_hint": "medium",
+    "rule_triggered": "geo_velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-054",
+    "transaction_id": "T-00060",
+    "card_id": "K-0004",
+    "customer_id": "C-0004",
+    "amount": 28.36,
+    "risk_hint": "low",
+    "rule_triggered": "amount_deviation",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-055",
+    "transaction_id": "T-00277",
+    "card_id": "K-0017",
+    "customer_id": "C-0017",
+    "amount": 5.96,
+    "risk_hint": "high",
+    "rule_triggered": "velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-056",
+    "transaction_id": "T-00567",
+    "card_id": "K-0034",
+    "customer_id": "C-0034",
+    "amount": 51.85,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-057",
+    "transaction_id": "T-00732",
+    "card_id": "K-0045",
+    "customer_id": "C-0045",
+    "amount": 5316.74,
+    "risk_hint": "medium",
+    "rule_triggered": "high_amount",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-058",
+    "transaction_id": "T-00627",
+    "card_id": "K-0038",
+    "customer_id": "C-0038",
+    "amount": 90.57,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-059",
+    "transaction_id": "T-00256",
+    "card_id": "K-0016",
+    "customer_id": "C-0016",
+    "amount": 6.61,
+    "risk_hint": "high",
+    "rule_triggered": "velocity",
+    "created_ts": "2025-01-15T12:00:00Z"
+  },
+  {
+    "alert_id": "A-060",
+    "transaction_id": "T-00612",
+    "card_id": "K-0037",
+    "customer_id": "C-0037",
+    "amount": 84.66,
+    "risk_hint": "medium",
+    "rule_triggered": "new_device",
+    "created_ts": "2025-01-15T12:00:00Z"
+  }
+]

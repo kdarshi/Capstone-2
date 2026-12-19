@@ -1,0 +1,23 @@
+# Model-router policy (FR-13). Evaluated top-down on UPSTREAM alert fields before any tool call.
+# Models are config, not code: validate against OpenRouter /models in the UI and edit here.
+# Explicit opt-out of the two-model requirement (FR-13): the user asked for ONE model on every tier. Remove this line
+# and set two distinct ids to restore the live router demo.
+allow_single_model: true
+models:
+  cheap:  {id: "anthropic/claude-haiku-4.5",          note: "low latency / low cost"}
+  mid:    {id: "anthropic/claude-haiku-4.5",  note: "balanced"}
+  strong: {id: "anthropic/claude-haiku-4.5",    note: "highest-risk / high-value alerts"}
+tiers:
+  - {name: R2, when: {any: [{risk_hint: high}, {amount_gte: 2000}]}, model: strong,
+     reason: "high upstream risk or amount >= 2,000 -> strongest model"}
+  - {name: R0, when: {all: [{risk_hint: low}, {amount_lt: 500}]}, model: cheap,
+     reason: "low risk and amount < 500 -> cheapest fast model"}
+  - {name: R1, when: {default: true}, model: mid,
+     reason: "everything else -> mid model"}
+# R3 is not selected here: it is assigned AFTER evidence gathering when guardrails trip or required
+# evidence is missing. R3 makes NO LLM call and forces escalation (insufficient/unsafe evidence).
+r3:
+  reason: "guardrail trip or insufficient evidence -> no LLM, forced escalate"
+unavailable_fallback_order: [strong, mid, cheap]   # explicit, logged switch when a model is down
+prices_per_mtok:                                    # USD per 1M tokens (input, output) — ESTIMATES for cost display
+  "anthropic/claude-haiku-4.5": [1.0, 5.0]

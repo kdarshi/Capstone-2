@@ -1,0 +1,50 @@
+{
+  "alert": "A-001",
+  "comparison": {
+    "v1": {
+      "recommendation": "approve",
+      "score": 6.65,
+      "reasons": [],
+      "tools": [
+        "get_customer_case_history",
+        "get_merchant_risk",
+        "get_recent_transactions",
+        "get_transaction",
+        "search_policy"
+      ]
+    },
+    "v2": {
+      "recommendation": "escalate",
+      "score": 31.65,
+      "reasons": [
+        "LOW_CONFIDENCE"
+      ],
+      "tools": [
+        "get_customer_case_history",
+        "get_device_fingerprint",
+        "get_merchant_risk",
+        "get_recent_transactions",
+        "get_transaction",
+        "search_policy",
+        "search_precedents"
+      ]
+    }
+  },
+  "alerts_where_versions_differ": [
+    "A-001",
+    "A-007",
+    "A-013",
+    "A-018",
+    "A-019",
+    "A-021",
+    "A-024",
+    "A-025",
+    "A-027",
+    "A-029",
+    "A-034",
+    "A-049",
+    "A-056",
+    "A-058",
+    "A-060"
+  ]
+}

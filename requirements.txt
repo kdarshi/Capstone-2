@@ -1,0 +1,12 @@
+# Pinned to the versions this project was built and tested with (Python 3.14).
+# Justification: see README "Dependencies".
+streamlit==1.65.0            # analyst UI
+httpx==0.28.1                # OpenRouter client + MockTransport in tests
+pydantic==2.14.4             # typed contracts at every boundary
+PyYAML==6.0.3                # versioned agent configs, routing policy, red-team cases
+chromadb==1.5.9              # two persistent collections (policy_clauses, case_precedents)
+sentence-transformers==6.1.0 # local embeddings (no key needed)
+numpy==2.5.4
+pandas==3.0.6                # evaluation tables
+plotly==7.2.0                # evaluation charts
+pytest==9.1.1

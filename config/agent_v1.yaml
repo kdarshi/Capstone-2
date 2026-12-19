@@ -1,0 +1,49 @@
+# Agent v1 — simpler recommendation policy: weighted rule score + flat confidence threshold,
+# no device tool, no precedent retrieval, case-history outcomes only (no free-text excerpts).
+version: v1
+description: "Rule-score policy, 4 live tools + policy RAG, flat threshold"
+tools:
+  enabled: [get_transaction, get_recent_transactions, get_merchant_risk, get_customer_case_history, search_policy]
+  required: [get_transaction, get_recent_transactions, get_merchant_risk, get_customer_case_history, search_policy]
+  timeout_s: 1.0   # sweep_hparams.py: lowest budget with >=99% stage success, p95<=5s (assumed latency dist.)
+  retries: 1
+  max_window_days: 30
+  case_history_limit: 5
+  case_note_excerpts: false
+  max_parallel: 4
+retrieval:
+  policy: {top_k: 3, min_similarity: 0.45}      # sweep: highest cutoff with formal recall 1.0 and 0 off-topic hits
+  precedents: {top_k: 2, min_similarity: 0.55}  # sweep: same rule
+agent:
+  max_steps: 4
+  temperature_reasoning: 0.1
+  temperature_write: 0.3
+  max_tokens_planner: 300
+  max_tokens_reasoning: 400
+  max_tokens_write: 700
+  llm_timeout_s: 20
+  max_regenerations: 3
+context_budget_chars: {tools: 4500, policy: 2000, precedents: 500}   # sweep: max observed x1.25, rounded up to 500
+policy:
+  weights:
+    merchant_risk: 0.35        # points per merchant risk point (max 35)
+    velocity_max: 25           # points at >= velocity_cap txns in 60 min
+    velocity_cap: 6
+    geo_mismatch: 15
+    amount_ratio_max: 15       # points at >= amount_ratio_cap x typical spend
+    amount_ratio_cap: 10
+    prior_fraud_each: 10
+    prior_fraud_max: 20
+    device_new: 0              # v1 has no device tool
+    device_shared: 0
+    geo_explained_discount: 0
+  thresholds: {approve_below: 30, decline_at: 50}
+  confidence_threshold: 0.5
+  high_value_threshold: 5000
+  conflict_merchant_risk: 80
+fallback:                      # rules-only fallback: conservative margins; independent of which version is active
+  approve_below: 15
+  decline_at: 65
+  confidence_threshold: 0.5
+  extra_tools: [get_device_fingerprint]          # the safety net always uses the device signal (v1 alone misses account takeover)
+  weights_override: {device_new: 25, device_shared: 15, geo_explained_discount: 15}

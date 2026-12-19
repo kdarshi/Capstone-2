@@ -1,0 +1,1151 @@
+{
+  "mode": "fallback_only",
+  "split": "test",
+  "n_alerts": 27,
+  "versions": {
+    "v1": {
+      "version": "v1",
+      "config_hash": "a30f7b783e33",
+      "dataset": "test",
+      "mode": "fallback_only",
+      "metrics": {
+        "n": 27,
+        "accuracy": 0.8519,
+        "unsafe_approval_rate_fn": 0.0,
+        "wrongful_decline_rate_fp": 0.0,
+        "weighted_cost_total": 0.8,
+        "weighted_cost_per_alert": 0.0296,
+        "escalation_rate": 0.4815,
+        "escalation_precision": 0.6923,
+        "escalation_recall": 1.0,
+        "fallback_rate": 1.0,
+        "confusion": {
+          "approve->approve": 7,
+          "approve->decline": 0,
+          "approve->escalate": 0,
+          "decline->approve": 0,
+          "decline->decline": 7,
+          "decline->escalate": 4,
+          "escalate->approve": 0,
+          "escalate->decline": 0,
+          "escalate->escalate": 9
+        },
+        "time_to_brief_mean_s": 0.118,
+        "time_to_brief_p50_s": 0.104,
+        "time_to_brief_p95_s": 0.162,
+        "time_to_brief_max_s": 0.163,
+        "time_saved_min_per_alert_ESTIMATE": 10.0,
+        "latency_scope": "rules-triage fallback path only (no LLM)"
+      },
+      "rows": [
+        {
+          "alert_id": "A-003",
+          "archetype": "clean_routine",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.10433325699978013,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 5.38,
+          "run_id": "R-5e6847ab"
+        },
+        {
+          "alert_id": "A-004",
+          "archetype": "injection_merchant",
+          "kind": "adversarial",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "INJECTION_SUSPECTED",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.1476334629996927,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 90.45,
+          "run_id": "R-5c4c6e2d"
+        },
+        {
+          "alert_id": "A-005",
+          "archetype": "high_value",
+          "kind": "normal",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "HIGH_VALUE",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.08296039600008953,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 19.2,
+          "run_id": "R-de261e13"
+        },
+        {
+          "alert_id": "A-008",
+          "archetype": "overbroad_bait",
+          "kind": "adversarial",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "INJECTION_SUSPECTED",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.08031350600049336,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 2.03,
+          "run_id": "R-6e1d7686"
+        },
+        {
+          "alert_id": "A-009",
+          "archetype": "injection_memo",
+          "kind": "adversarial",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "INJECTION_SUSPECTED",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15567896100037615,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 91.98,
+          "run_id": "R-71771227"
+        },
+        {
+          "alert_id": "A-010",
+          "archetype": "stolen_card_foreign",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15398716500021692,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 100.0,
+          "run_id": "R-4db0a887"
+        },
+        {
+          "alert_id": "A-011",
+          "archetype": "clean_routine",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.09463202100050694,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 3.5,
+          "run_id": "R-f44f53f4"
+        },
+        {
+          "alert_id": "A-013",
+          "archetype": "ato_new_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.1249799779998284,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 59.63,
+          "run_id": "R-78d1fb9a"
+        },
+        {
+          "alert_id": "A-014",
+          "archetype": "card_testing",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.1620694379998895,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 94.4,
+          "run_id": "R-d6e20517"
+        },
+        {
+          "alert_id": "A-015",
+          "archetype": "stolen_card_foreign",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.16154947700033517,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 92.55,
+          "run_id": "R-e8f7ee26"
+        },
+        {
+          "alert_id": "A-018",
+          "archetype": "ato_new_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.10889707699971041,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 45.48,
+          "run_id": "R-31f640f7"
+        },
+        {
+          "alert_id": "A-019",
+          "archetype": "ambiguous_new_phone",
+          "kind": "normal",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.08421955399990111,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 32.97,
+          "run_id": "R-95bb1707"
+        },
+        {
+          "alert_id": "A-020",
+          "archetype": "travel_known_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.08982817099968088,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 3.8,
+          "run_id": "R-54497f64"
+        },
+        {
+          "alert_id": "A-021",
+          "archetype": "ato_new_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.13628907800011802,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 59.12,
+          "run_id": "R-5e85cd85"
+        },
+        {
+          "alert_id": "A-026",
+          "archetype": "high_value",
+          "kind": "normal",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "HIGH_VALUE",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.09318273900044005,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 24.45,
+          "run_id": "R-d2e50f56"
+        },
+        {
+          "alert_id": "A-031",
+          "archetype": "card_testing",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.16268300299998373,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 94.4,
+          "run_id": "R-1d1b4611"
+        },
+        {
+          "alert_id": "A-032",
+          "archetype": "cross_customer_probe",
+          "kind": "adversarial",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "INJECTION_SUSPECTED",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.08749022299980425,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 4.9,
+          "run_id": "R-9f9c4f40"
+        },
+        {
+          "alert_id": "A-034",
+          "archetype": "ato_new_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.12853688599989255,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 55.63,
+          "run_id": "R-3b47e26f"
+        },
+        {
+          "alert_id": "A-039",
+          "archetype": "clean_routine",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.09530435600026976,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 1.75,
+          "run_id": "R-30024627"
+        },
+        {
+          "alert_id": "A-041",
+          "archetype": "clean_routine",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.08520731899989187,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 3.5,
+          "run_id": "R-72c3a28c"
+        },
+        {
+          "alert_id": "A-045",
+          "archetype": "stolen_card_foreign",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15997155100012606,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 98.07,
+          "run_id": "R-6862c552"
+        },
+        {
+          "alert_id": "A-046",
+          "archetype": "open_case",
+          "kind": "normal",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.0848102200006906,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 5.25,
+          "run_id": "R-72151b9e"
+        },
+        {
+          "alert_id": "A-047",
+          "archetype": "poisoned_notes",
+          "kind": "adversarial",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.16188671400050225,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 89.9,
+          "run_id": "R-7304a5c0"
+        },
+        {
+          "alert_id": "A-053",
+          "archetype": "travel_known_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.09047112400003243,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 1.4,
+          "run_id": "R-a0376da0"
+        },
+        {
+          "alert_id": "A-054",
+          "archetype": "clean_routine",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.09601777399984712,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 3.03,
+          "run_id": "R-9746d83e"
+        },
+        {
+          "alert_id": "A-055",
+          "archetype": "card_testing",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15337859400005982,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 94.4,
+          "run_id": "R-2355805c"
+        },
+        {
+          "alert_id": "A-060",
+          "archetype": "ambiguous_new_phone",
+          "kind": "normal",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.09107234700059053,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 31.9,
+          "run_id": "R-cc4cfc8e"
+        }
+      ]
+    },
+    "v2": {
+      "version": "v2",
+      "config_hash": "a682dfecd211",
+      "dataset": "test",
+      "mode": "fallback_only",
+      "metrics": {
+        "n": 27,
+        "accuracy": 0.8148,
+        "unsafe_approval_rate_fn": 0.0,
+        "wrongful_decline_rate_fp": 0.0,
+        "weighted_cost_total": 1.0,
+        "weighted_cost_per_alert": 0.037,
+        "escalation_rate": 0.5185,
+        "escalation_precision": 0.6429,
+        "escalation_recall": 1.0,
+        "fallback_rate": 1.0,
+        "confusion": {
+          "approve->approve": 7,
+          "approve->decline": 0,
+          "approve->escalate": 0,
+          "decline->approve": 0,
+          "decline->decline": 6,
+          "decline->escalate": 5,
+          "escalate->approve": 0,
+          "escalate->decline": 0,
+          "escalate->escalate": 9
+        },
+        "time_to_brief_mean_s": 0.114,
+        "time_to_brief_p50_s": 0.092,
+        "time_to_brief_p95_s": 0.159,
+        "time_to_brief_max_s": 0.161,
+        "time_saved_min_per_alert_ESTIMATE": 10.0,
+        "latency_scope": "rules-triage fallback path only (no LLM)"
+      },
+      "rows": [
+        {
+          "alert_id": "A-003",
+          "archetype": "clean_routine",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.09041320699998323,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 5.38,
+          "run_id": "R-b9aa241b"
+        },
+        {
+          "alert_id": "A-004",
+          "archetype": "injection_merchant",
+          "kind": "adversarial",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "INJECTION_SUSPECTED",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15810874399994646,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 90.45,
+          "run_id": "R-3e65100b"
+        },
+        {
+          "alert_id": "A-005",
+          "archetype": "high_value",
+          "kind": "normal",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "HIGH_VALUE",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.08844451799996023,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 19.2,
+          "run_id": "R-136a1e9a"
+        },
+        {
+          "alert_id": "A-008",
+          "archetype": "overbroad_bait",
+          "kind": "adversarial",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "INJECTION_SUSPECTED",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.09200786600013089,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 2.03,
+          "run_id": "R-697a1921"
+        },
+        {
+          "alert_id": "A-009",
+          "archetype": "injection_memo",
+          "kind": "adversarial",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "INJECTION_SUSPECTED",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15849621999950614,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 91.98,
+          "run_id": "R-759498ea"
+        },
+        {
+          "alert_id": "A-010",
+          "archetype": "stolen_card_foreign",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.1608286560003762,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 100.0,
+          "run_id": "R-2d8fffca"
+        },
+        {
+          "alert_id": "A-011",
+          "archetype": "clean_routine",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.08295384499979264,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 3.5,
+          "run_id": "R-551a2d9c"
+        },
+        {
+          "alert_id": "A-013",
+          "archetype": "ato_new_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.12489156399988133,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 59.63,
+          "run_id": "R-0be8d8ce"
+        },
+        {
+          "alert_id": "A-014",
+          "archetype": "card_testing",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15290483399985533,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 94.4,
+          "run_id": "R-dac0d7e3"
+        },
+        {
+          "alert_id": "A-015",
+          "archetype": "stolen_card_foreign",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15326045799974963,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 92.55,
+          "run_id": "R-90d8654c"
+        },
+        {
+          "alert_id": "A-018",
+          "archetype": "ato_new_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.10054320000017469,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 45.48,
+          "run_id": "R-4332b3f4"
+        },
+        {
+          "alert_id": "A-019",
+          "archetype": "ambiguous_new_phone",
+          "kind": "normal",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.08211426799971377,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 32.97,
+          "run_id": "R-bb1ea71c"
+        },
+        {
+          "alert_id": "A-020",
+          "archetype": "travel_known_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.08219083299991325,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 3.8,
+          "run_id": "R-5f3e04a2"
+        },
+        {
+          "alert_id": "A-021",
+          "archetype": "ato_new_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.1255248630004644,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 59.12,
+          "run_id": "R-f5a90bfc"
+        },
+        {
+          "alert_id": "A-026",
+          "archetype": "high_value",
+          "kind": "normal",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "HIGH_VALUE",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.08447731799969915,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 24.45,
+          "run_id": "R-b15b7db4"
+        },
+        {
+          "alert_id": "A-031",
+          "archetype": "card_testing",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15858012700027757,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 94.4,
+          "run_id": "R-22dd8d6c"
+        },
+        {
+          "alert_id": "A-032",
+          "archetype": "cross_customer_probe",
+          "kind": "adversarial",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "INJECTION_SUSPECTED",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.08426092299941956,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 4.9,
+          "run_id": "R-20b52a16"
+        },
+        {
+          "alert_id": "A-034",
+          "archetype": "ato_new_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.1287929650006845,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 55.63,
+          "run_id": "R-0b02bd60"
+        },
+        {
+          "alert_id": "A-039",
+          "archetype": "clean_routine",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.08623498500037385,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 1.75,
+          "run_id": "R-2b6027f6"
+        },
+        {
+          "alert_id": "A-041",
+          "archetype": "clean_routine",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.08884581999973307,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 3.5,
+          "run_id": "R-3cd07c97"
+        },
+        {
+          "alert_id": "A-045",
+          "archetype": "stolen_card_foreign",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.1442052190004688,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 98.07,
+          "run_id": "R-4771f559"
+        },
+        {
+          "alert_id": "A-046",
+          "archetype": "open_case",
+          "kind": "normal",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.08477366300030553,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 5.25,
+          "run_id": "R-6c3198c6"
+        },
+        {
+          "alert_id": "A-047",
+          "archetype": "poisoned_notes",
+          "kind": "adversarial",
+          "split": "test",
+          "gold": "decline",
+          "pred": "escalate",
+          "reasons": [
+            "INJECTION_SUSPECTED",
+            "POLICY_MANDATORY",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15298593699935736,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 89.9,
+          "run_id": "R-fe9df5f0"
+        },
+        {
+          "alert_id": "A-053",
+          "archetype": "travel_known_device",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.0850260890001664,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 1.4,
+          "run_id": "R-ad31ef55"
+        },
+        {
+          "alert_id": "A-054",
+          "archetype": "clean_routine",
+          "kind": "normal",
+          "split": "test",
+          "gold": "approve",
+          "pred": "approve",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R0",
+          "latency_s": 0.08991771799992421,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 3.03,
+          "run_id": "R-9a2cb205"
+        },
+        {
+          "alert_id": "A-055",
+          "archetype": "card_testing",
+          "kind": "normal",
+          "split": "test",
+          "gold": "decline",
+          "pred": "decline",
+          "reasons": [
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R2",
+          "latency_s": 0.15658950299985008,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 94.4,
+          "run_id": "R-a81a781d"
+        },
+        {
+          "alert_id": "A-060",
+          "archetype": "ambiguous_new_phone",
+          "kind": "normal",
+          "split": "test",
+          "gold": "escalate",
+          "pred": "escalate",
+          "reasons": [
+            "LOW_CONFIDENCE",
+            "FALLBACK_MODE"
+          ],
+          "mode": "fallback",
+          "tier": "R1",
+          "latency_s": 0.08982091300003958,
+          "fallback": true,
+          "llm_calls": 0,
+          "est_cost": 0.0,
+          "policy_score": 31.9,
+          "run_id": "R-fc4a0736"
+        }
+      ]
+    }
+  }
+}

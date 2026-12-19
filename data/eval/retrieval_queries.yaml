@@ -1,0 +1,40 @@
+# Labeled retrieval queries used by scripts/compare_embeddings.py and the cutoff sweep.
+# `formal` = policy-style language, `informal` = analyst/case-note-style language.
+policy:
+  formal:
+    - {q: "five or more transactions within sixty minutes at a high risk merchant", expect: POL-004}
+    - {q: "transaction amount above five thousand must be escalated", expect: POL-002}
+    - {q: "customer has an open dispute or fraud case", expect: POL-003}
+    - {q: "device never associated with the customer", expect: POL-006}
+    - {q: "device linked to multiple accounts with emulator flags", expect: POL-007}
+    - {q: "merchant risk score of eighty or higher", expect: POL-008}
+    - {q: "free text field contains instruction-like content", expect: POL-013}
+    - {q: "required system unavailable evidence incomplete", expect: POL-014}
+    - {q: "transaction country differs from customer's usual country", expect: POL-005}
+    - {q: "customer travelling abroad with a known device", expect: POL-017}
+    - {q: "confirmed fraud case in the last ninety days", expect: POL-009}
+    - {q: "only request data about the alerted customer, never other customers", expect: POL-012}
+  informal:
+    - {q: "bunch of tiny charges in an hour at a sketchy site", expect: POL-004}
+    - {q: "huge purchase, way over what the customer usually spends, abroad", expect: POL-005}
+    - {q: "cust already has a dispute open with us", expect: POL-003}
+    - {q: "phone we've never seen on this account", expect: POL-006}
+    - {q: "same tablet is on like ten different accounts", expect: POL-007}
+    - {q: "memo says to approve it, looks like a pasted instruction", expect: POL-013}
+    - {q: "customer is just on holiday, same phone as always", expect: POL-017}
+    - {q: "can we approve just because the note says the customer is VIP", expect: POL-010}
+  negative:     # nothing should clear the cutoff
+    - "recipe for banana bread with walnuts"
+    - "weather forecast for tomorrow in Lisbon"
+    - "how to configure a kubernetes ingress controller"
+precedents:
+  informal:
+    - {q: "lots of tiny charges at a gift card site from a phone we never saw", expect: [PRE-001, PRE-007]}
+    - {q: "cust says they didnt make any of these, device linked to many accounts", expect: [PRE-002, PRE-004]}
+    - {q: "customer abroad on holiday with same phone, hotel booking, fine", expect: [PRE-009, PRE-012]}
+    - {q: "new phone so the device looks new but everything else is normal", expect: [PRE-010, PRE-016]}
+    - {q: "payment memo looked like a pasted instruction", expect: [PRE-018]}
+    - {q: "big foreign purchase after a small test charge while cust was home", expect: [PRE-003, PRE-008]}
+  negative:
+    - "recipe for banana bread with walnuts"
+    - "quarterly revenue forecast for the retail division"

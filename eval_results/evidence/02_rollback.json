@@ -1,0 +1,37 @@
+{
+  "alert": "A-001",
+  "mode": "offline-scripted-transport",
+  "before": {
+    "version": "v2",
+    "recommendation": "escalate",
+    "reasons": [
+      "LOW_CONFIDENCE"
+    ]
+  },
+  "rolled_back_to": "v1",
+  "after": {
+    "version": "v1",
+    "recommendation": "approve",
+    "reasons": []
+  },
+  "version_events": [
+    {
+      "id": 2,
+      "from_version": "v2",
+      "to_version": "v1",
+      "kind": "rollback",
+      "reason": "v2 raised the escalation volume; rolling back to v1 (evidence run)",
+      "actor": "analyst",
+      "ts": "2026-12-19T07:02:32.863663Z"
+    },
+    {
+      "id": 1,
+      "from_version": "v2",
+      "to_version": "v2",
+      "kind": "switch",
+      "reason": "promote v2 for evidence run",
+      "actor": "analyst",
+      "ts": "2026-12-19T07:02:32.743647Z"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Secrets — API keys must never be committed
+.env
+.env.*
+!.env.example
+*.key
+secrets/
+
+# Runtime state (regenerable: make data / make index)
+data/app.db
+data/app.db-*
+data/index/
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
